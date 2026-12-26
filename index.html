@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mehul Meshram | Student Developer & Builder</title>
+    <meta name="description" content="Portfolio of Mehul Meshram — a student developer exploring web development, MERN stack, AI/ML and technology-driven solutions.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Mehul Meshram | Student Developer & Builder">
+    <meta property="og:description" content="Portfolio of Mehul Meshram — a student developer exploring web development, MERN stack, AI/ML and technology-driven solutions.">
+    <meta property="og:type" content="website">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="intro-screen" aria-hidden="true">
+        <div class="intro-seal"><span></span></div>
+        <p>CHAKRA FLOW <b>01</b></p>
+    </div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+    <div class="scroll-flow" aria-hidden="true"><span></span><b>CHAKRA FLOW</b></div>
+    <!-- Background element -->
+    <div class="tech-background" aria-hidden="true">
+        <div class="energy-grid"></div>
+        <div class="chakra-orbit orbit-one"></div>
+        <div class="chakra-orbit orbit-two"></div>
+        <div class="chakra-core"></div>
+        <div class="particle-field" id="particle-field"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">MEHUL.</a>
+            
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#journey">Journey</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle dark/light mode">
+                    <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <a href="#" data-bind="resume" target="_blank" class="btn outline small desktop-only">Resume</a>
+                
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content fade-in">
+                <div class="hero-label">LEARN &rarr; BUILD &rarr; EXPERIMENT &rarr; IMPROVE</div>
+                <div class="editorial-kicker">PORTFOLIO / 2026 <span>●</span> AMRAVATI — INDIA</div>
+                <h1>MORE THAN JUST A <span>STUDENT.</span></h1>
+                <h2 data-bind="tagline" class="gradient-text">Building ideas into meaningful digital experiences.</h2>
+                <p data-bind="intro" class="hero-intro">I'm a technology-focused student and aspiring software developer who enjoys turning ideas into practical digital solutions. I'm continuously learning, building projects, exploring modern technologies, and looking for opportunities to grow through real-world experience.</p>
+                
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary">View My Work</a>
+                    <a href="#" data-bind="resume" target="_blank" class="btn secondary">Download Resume</a>
+                </div>
+                
+                <div class="hero-socials">
+                    <a href="#" data-bind="github" target="_blank" aria-label="GitHub"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+                    <a href="#" data-bind="linkedin" target="_blank" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                    <a href="#" data-bind="email" aria-label="Email"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
+                </div>
+            </div>
+            
+            <div class="hero-visual fade-in">
+                <div class="anime-reference-main">
+                    <img src="Asset/images.jpeg" alt="Naruto anime reference artwork">
+                    <span>reference frame / 01</span>
+                </div>
+                <div class="anime-reference-small">
+                    <img src="Asset/images%20(1).jpeg" alt="Naruto team anime reference artwork">
+                    <span>reference frame / 02</span>
+                </div>
+                <div class="hero-sigil" aria-hidden="true">
+                    <span class="sigil-ring ring-one"></span>
+                    <span class="sigil-ring ring-two"></span>
+                    <span class="sigil-mark">M</span>
+                </div>
+                <div class="code-editor">
+                    <div class="editor-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="editor-title">mehul.js</span>
+                    </div>
+                    <div class="editor-body" id="typing-text">
+                        <!-- Content inserted by JS -->
+                    </div>
+                </div>
+                <div class="hero-status"><span class="status-pulse"></span> chakra system: active</div>
+            </div>
+        </section>
+
+        <div class="editorial-marquee" aria-label="Portfolio themes">
+            <div class="marquee-track"><span>STUDENT DEVELOPER</span><i>✦</i><span>WEB / AI / SOCIAL IMPACT</span><i>✦</i><span>BUILD WITH PURPOSE</span><i>✦</i><span>STUDENT DEVELOPER</span><i>✦</i><span>WEB / AI / SOCIAL IMPACT</span><i>✦</i></div>
+        </div>
+
+        <!-- Quick Stats Strip -->
+        <section class="stats-strip">
+            <div class="container" id="stats-container">
+                <!-- Content inserted by JS -->
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2 class="section-title">The Shinobi Mindset.</h2>
+                    <p class="section-subtitle">I'm a college student passionate about technology, actively learning software and web development, and exploring full-stack concepts, AI/ML, and social impact technology.</p>
+                </div>
+                
+                <div class="features-grid" id="about-features">
+                    <!-- Content inserted by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Philosophy Section -->
+        <section class="section philosophy-section">
+            <div class="container">
+                <h2 class="section-title text-center fade-in">My Approach <span class="chapter-label">CHAPTER 01 / TRAINING</span></h2>
+                <div class="philosophy-flow fade-in">
+                    <div class="flow-step">
+                        <div class="flow-icon">
+                            <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                        </div>
+                        <h3>Learn</h3>
+                        <p>Understand the fundamentals.</p>
+                    </div>
+                    <div class="flow-arrow">&rarr;</div>
+                    <div class="flow-step">
+                        <div class="flow-icon">
+                            <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                        </div>
+                        <h3>Build</h3>
+                        <p>Turn knowledge into working projects.</p>
+                    </div>
+                    <div class="flow-arrow">&rarr;</div>
+                    <div class="flow-step">
+                        <div class="flow-icon">
+                            <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                        </div>
+                        <h3>Experiment</h3>
+                        <p>Try different ideas and technologies.</p>
+                    </div>
+                    <div class="flow-arrow">&rarr;</div>
+                    <div class="flow-step">
+                        <div class="flow-icon">
+                            <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M23 6l-9.5 9.5-5-5L1 18"></path><polyline points="16 6 23 6 23 13"></polyline></svg>
+                        </div>
+                        <h3>Improve</h3>
+                        <p>Learn from mistakes and feedback.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Journey Section -->
+        <section id="journey" class="section">
+            <div class="container">
+                <h2 class="section-title fade-in">My Journey <span class="chapter-label">CHAPTER 02 / PATH</span></h2>
+                <div class="timeline" id="journey-timeline">
+                    <!-- Content inserted by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section bg-secondary">
+            <div class="container">
+                <h2 class="section-title fade-in">My Arsenal <span class="chapter-label">CHAPTER 03 / ABILITIES</span></h2>
+                <div class="skills-wrapper" id="skills-container">
+                    <!-- Content inserted by JS -->
+                </div>
+
+                <div class="exploring-section fade-in">
+                    <h3>Currently Exploring</h3>
+                    <p class="subtitle">Always Learning. Always Building.</p>
+                    <div class="exploring-grid" id="exploring-container">
+                        <!-- Content inserted by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title fade-in">Missions <span class="chapter-label">CHAPTER 04 / FIELD WORK</span></h2>
+                <div class="projects-grid" id="projects-container">
+                    <!-- Content inserted by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Impact Feature -->
+        <section class="section impact-section">
+            <div class="container text-center fade-in">
+                <h2 class="section-title">Technology With Purpose</h2>
+                <p class="impact-message">Technology becomes more meaningful when it helps solve problems that matter.</p>
+                <div class="impact-content">
+                    <div class="impact-logo">Deep Roots Foundation</div>
+                    <p>An initiative focused on hunger relief, education, livelihood generation, and upliftment of underserved communities.</p>
+                    <a href="#projects" class="btn primary">Explore Deep Roots Foundation</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education Grid -->
+        <section id="education" class="section bg-secondary">
+            <div class="container">
+                <div class="bento-grid">
+                    <div class="bento-item experience-box fade-in">
+                        <h2 class="bento-title">Experience & Involvement</h2>
+                        <div id="experience-container" class="exp-list">
+                            <!-- Content inserted by JS -->
+                        </div>
+                    </div>
+                    
+                    <div class="bento-item education-box fade-in">
+                        <h2 class="bento-title">Training Arc</h2>
+                        <div id="education-container">
+                            <!-- Content inserted by JS -->
+                        </div>
+                    </div>
+
+                    <div class="bento-item achievements-box fade-in">
+                        <h2 class="bento-title">Achievements & Activities</h2>
+                        <div id="achievements-container" class="ach-list">
+                            <!-- Content inserted by JS -->
+                        </div>
+                    </div>
+
+                    <div class="bento-item certs-box fade-in">
+                        <h2 class="bento-title">Scrolls & Certifications</h2>
+                        <div id="certifications-container" class="certs-list">
+                            <!-- Content inserted by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Me Section -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title text-center fade-in">What I Bring</h2>
+                <div class="why-grid" id="why-me-container">
+                    <!-- Content inserted by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container fade-in">
+                <div class="contact-header">
+                    <h2 class="section-title">Let’s Build Something Meaningful.</h2>
+                    <p>I’m always open to internships, learning opportunities, technical collaborations, interesting projects and conversations around technology.</p>
+                </div>
+                
+                <div class="contact-content">
+                    <div class="contact-cards">
+                        <a href="#" data-bind="email" class="contact-card">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            <h3>Email</h3>
+                            <span data-bind="email-text">Email Me</span>
+                        </a>
+                        <a href="#" data-bind="github" target="_blank" class="contact-card">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            <h3>GitHub</h3>
+                            <span>View Profile</span>
+                        </a>
+                        <a href="#" data-bind="linkedin" target="_blank" class="contact-card">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            <h3>LinkedIn</h3>
+                            <span>Connect</span>
+                        </a>
+                    </div>
+                    
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="Opportunity / Collaboration">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required placeholder="Hello Mehul, I'd like to discuss..."></textarea>
+                        </div>
+                        <button type="submit" class="btn primary full-width"><span class="send-label">Send Message</span><span class="release-label">Release Chakra</span></button>
+                    </form>
+                </div>
+                
+                <div class="contact-resume text-center" style="margin-top: 4rem;">
+                    <a href="#" data-bind="resume" target="_blank" class="btn secondary large">Download My Full Resume</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">MEHUL.</a>
+                <p data-bind="role" class="footer-subtitle">Student Developer • Builder • Lifelong Learner</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="link-col">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                </div>
+                <div class="link-col">
+                    <a href="#projects">Projects</a>
+                    <a href="#journey">Journey</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            
+            <div class="footer-social">
+                <a href="#" data-bind="github" target="_blank" aria-label="GitHub"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+                <a href="#" data-bind="linkedin" target="_blank" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                <a href="#" data-bind="email" aria-label="Email"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 <span data-bind="name">Mehul Meshram</span>. All rights reserved.</p>
+            <p class="built-with">Designed & Built with HTML, CSS & JavaScript.</p>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal" id="project-modal">
+        <div class="modal-content">
+            <button class="close-modal" aria-label="Close modal">&times;</button>
+            <div id="modal-body">
+                <!-- Content inserted dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
